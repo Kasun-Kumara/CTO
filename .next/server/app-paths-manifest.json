@@ -1,0 +1,6 @@
+{
+  "/api/github/overview/route": "app/api/github/overview/route.js",
+  "/api/github/analyze/route": "app/api/github/analyze/route.js",
+  "/page": "app/page.js",
+  "/github/page": "app/github/page.js"
+}
